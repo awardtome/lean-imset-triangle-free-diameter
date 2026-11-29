@@ -1,0 +1,12 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+f897ebcf72cd16f89ab4577d0c826cd14afaafc7
+'BinaryEdge.edge_of_unique_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinkEdge.forced_sink_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinkEdge.triangle_free_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinkEdge.leaf_forced_sink_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinkEdge.all_triangle_free_sink_moves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryEdge.fixed_coordinates_face' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinkEdge.lift_cim_isExtreme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinkEdge.triangle_free_diameter_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SinkEdge.triangle_free_polytope_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean exit code: 0
