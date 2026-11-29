@@ -1,6 +1,21 @@
-# Triangle-free fixed-skeleton characteristic imset diameter
+# A Diameter Bound for Triangle-Free Characteristic Imset Polytopes（无三角形骨架的特征 imset 多面体直径上界）
 
 **Zuan Fan (范祖桉), Hainan Normal University (海南师范大学)**
+
+## Result at a glance（成果概览）
+
+- **Mathematical statement:** For any triangle-free skeleton on `n` vertices, the characteristic imset polytope has edge diameter at most `max(0,n−2)`.
+- **Proof idea:** Forcing a sink preserves the imset or moves along a genuine edge. The sink face identifies with the characteristic imset polytope after deleting that vertex; induction gives the bound.
+- **Formal scope:** `SinkEdge.triangle_free_polytope_walk` proves the bound on actual polytope vertices. The supplementary `2τ(G)` bound is not part of that Lean theorem.
+
+## Files and reproducibility（源文件与复现）
+
+- **Lean source:** [TriangleFreeDiameter.lean](TriangleFreeDiameter.lean).
+- **Archived Lean output:** [verification-diameter.txt](verification-diameter.txt).
+- **Toolchain:** Lean 4.24.0 and mathlib commit `f897ebcf72cd16f89ab4577d0c826cd14afaafc7`. See the reproduction instructions below for the exact command; optional computer searches and simulations are not premises of the Lean proof.
+- **Integrity:** Run `sha256sum -c SHA256SUMS` to verify this copy. No claim of publication priority is made. Related literature and proof limitations appear in the detailed notes below.
+
+## Full mathematical notes（完整数学说明）
 
 For a finite simple triangle-free graph G on n ≥ 2 vertices, any two vertices of
 the characteristic imset polytope CIM_G can be joined by at most n−2 edges of
